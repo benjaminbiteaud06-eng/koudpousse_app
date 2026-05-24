@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "245720815908",
+    "project_id": "koudpousse-b2892",
+    "storage_bucket": "koudpousse-b2892.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:245720815908:android:491c20025aa64845ba7bb1",
+        "android_client_info": {
+          "package_name": "com.example.koudpousse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiq4buouatbtEM6nh3zd9HcBckt2oPkjA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
